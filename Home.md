@@ -14,7 +14,7 @@ Welcome to the Hw2_chicago_data_challenge wiki!
 **Solution Environment** : Visual Studio Ultimate 2013  
 **Testing Framework used** : Nunit Framework  
 
-**Approach **:  
+**Approach**:  
 1.Parsed the Grocery Stores CSV file and stored the values of grocery store names, license ID in an array of structure.  
 2.Parsed the Food Inspection CSV file and stored the values of only grocery stores for the year 2013 in an array of structure.  
 3.Parsed the building Inspection CSV file and store the values of building address and building violations.  
@@ -25,6 +25,7 @@ Welcome to the Hw2_chicago_data_challenge wiki!
 8.In the final database checked for multiple entries with different dates to consider only latest cases.  
 9.Displayed options to the user to see the different types of records that the user wishes to see.  
 10.Displayed the selected records to the user.  
+
 **Nunit Test**  
 Nunit Framework is used with project for testing the modules by adding reference to Nunit dll. Test cases have been added to test every module used for parsing the data and populating the results. The test files are sotred in the testData folder. A separate file has been created to test every case.
 
@@ -35,7 +36,7 @@ Nunit Framework is used with project for testing the modules by adding reference
 Test passes if the condition in assert matches, else the test fails. The data in the given file is not grocery store and hence the test has been deliberately failed.  
 **Unit Test 5** : Checks if the data in food inspection is for grocery stores and for the year 2013 
 Test passes if the condition in assert matches, else the test fails. The data in the given file is not for the year 2013 and hence the test has been deliberately failed.  
-**Unit Test 6 **:Checks if the data in food inspection is for grocery stores and for the year 2013.
+**Unit Test 6**:Checks if the data in food inspection is for grocery stores and for the year 2013.
 Test passes if the condition in assert matches, else the test fails. The data in the file is not for the year 2013 and it is not grocery store and hence the test has been deliberately failed.    
 **Unit Test 7** : Checks if the building violations file in the given path is getting parsed. 
 Test passes if the condition in assert matches, else the test fails. The address in the given file is same as that in the assert condition. Hence the test passes.  
