@@ -2,7 +2,8 @@ Welcome to the Hw2_chicago_data_challenge wiki!
 
 **Objective**: To verify if the grocery stores in Chicago have food inspections.To find the grocery stores that have failed food inspections. To find if the same grocery stores that have failed food inspections also have building violations. To observe details like the grocery stores that have not undergone any inspections.  
 
-**Data Used**: 
+**Data Used**:  
+ 
 1.Grocery Stores 2013--https://data.cityofchicago.org/Community-Economic-Development/Grocery-Stores-2013/53t8-wyrc  
 
 2.Food Inspections---https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5  
