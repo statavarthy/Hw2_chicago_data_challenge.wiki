@@ -35,7 +35,7 @@ Nunit Framework is used with project for testing the modules by adding reference
 Test passes if the condition in assert matches, else the test fails. The data in the given file is not grocery store and hence the test has been deliberately failed.  
 **Unit Test 5** : Checks if the data in food inspection is for grocery stores and for the year 2013 
 Test passes if the condition in assert matches, else the test fails. The data in the given file is not for the year 2013 and hence the test has been deliberately failed.  
-**Unit Test 6 **:Checks if the data in food inspection is for grocery stores and for the year 2013 
+**Unit Test 6 **:Checks if the data in food inspection is for grocery stores and for the year 2013.
 Test passes if the condition in assert matches, else the test fails. The data in the file is not for the year 2013 and it is not grocery store and hence the test has been deliberately failed.    
 **Unit Test 7** : Checks if the building violations file in the given path is getting parsed. 
 Test passes if the condition in assert matches, else the test fails. The address in the given file is same as that in the assert condition. Hence the test passes.  
