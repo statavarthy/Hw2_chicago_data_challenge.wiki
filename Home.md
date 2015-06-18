@@ -30,15 +30,15 @@ Welcome to the Hw2_chicago_data_challenge wiki!
 Nunit Framework is used with project for testing the modules by adding reference to Nunit dll. Test cases have been added to test every module used for parsing the data and populating the results. The test files are stored in the testData folder. A separate file has been created to test every case.  
 
 **Unit Test 1**:Checks if the file in the given path is valid. File not Found Exception is thrown when the test fails.
-**Unit Test 2** :Checks if the file in the given path is empty. If it is empty the test is failed and message is displayed.  
-**Unit Test 3** :Checks if the grocery file in the given path is getting parsed. Test passes if the condition in assert matches, else the test fails.The license ID in the given file is compared with the expected license ID.   
-**Unit Test 4** :Checks if the Food Inspection file in the given path is getting parsed. Test passes if the condition in assert matches, else the test fails. The license ID in the given file is compared with the expected license ID.  
-**Unit Test 5** :Checks if the data in food inspection is for "grocery" stores and for the year 2013 
-Test passes if the condition in assert matches, else the test fails. The data in the given file is not grocery store and hence the test has been deliberately failed.  
-**Unit Test 6** : Checks if the data in food inspection is for grocery stores and for the year 2013 
-Test passes if the condition in assert matches, else the test fails. The data in the given file is not for the year 2013 and hence the test has been deliberately failed.  
+**Unit Test 2**:Checks if the file in the given path is empty. If it is empty the test is failed and message is displayed.  
+**Unit Test 3**:Checks if the grocery file in the given path is getting parsed. Test passes if the condition in assert matches, else the test fails.The license ID in the given file is compared with the expected license ID.   
+**Unit Test 4**:Checks if the Food Inspection file in the given path is getting parsed. Test passes if the condition in assert matches, else the test fails. The license ID in the given file is compared with the expected license ID.  
+**Unit Test 5**:Checks if the data in food inspection is for "grocery" stores and for the year 2013 
+Test passes if the condition in assert matches, else the test fails.The condition in the assert statement matches and hence the test passes.  
+**Unit Test 6**: Checks if the data in food inspection is for grocery stores and for the year 2013 
+Test passes if the condition in assert matches, else the test fails. The condition in the assert statement matches and hence the test passes.   
 **Unit Test 7**:Checks if the data in food inspection is for grocery stores and for the year 2013.
-Test passes if the condition in assert matches, else the test fails. The data in the file is not for the year 2013 and it is not grocery store and hence the test has been deliberately failed.    
+Test passes if the condition in assert matches, else the test fails. The condition in the assert statement matches and hence the test passes.     
 **Unit Test 8** : Checks if the building violations file in the given path is getting parsed. 
 Test passes if the condition in assert matches, else the test fails. The address in the given file is same as that in the assert condition. Hence the test passes.  
 **Unit Test 9** :Checks if the data in grocery store is correlated with data in food inspection and building violations .Test passes if the condition in assert matches, else the test fails. The data in the final analysis has an expected License ID. The correlation of the store with expected license ID is done with food and building data. Hence the test passes.  
